@@ -103,7 +103,7 @@ Wichtig:
 
 Mika Lox Control ist ein unabhängiges Produkt von Michael Gärtner Photovoltaik. Es ist kein offizielles Produkt von Loxone, steht in keiner Verbindung zu Loxone und umfasst keinen offiziellen Loxone-Support.
 
-Du kannst die Firmware 3 Tage kostenlos testen. Danach brauchst du für die weitere Nutzung einen persönlichen Zugangscode: **20 € einmalig je Display, inkl. MwSt.** Er gilt dauerhaft für dieses eine Gerät. Ohne Zugangscode ist das Gerät nach der Demo nicht nutzbar.
+Du kannst die Firmware 3 Tage kostenlos testen. Danach brauchst du für die weitere Nutzung einen persönlichen Zugangscode: **20 € einmalig je Display (Endpreis).** Er gilt dauerhaft für dieses eine Gerät. Ohne Zugangscode ist das Gerät nach der Demo nicht nutzbar.
 
 **Nicht wundern:** Bezahlt wird künftig über Paddle.com, unseren Verkaufspartner. Paddle ist dabei der Verkäufer, schickt dir die Rechnung und führt die Mehrwertsteuer ab. Auf Rechnung und Kontoauszug steht deshalb „Paddle“. Bis dahin zahlst du wie bisher über PayPal.
 
