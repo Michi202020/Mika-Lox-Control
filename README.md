@@ -99,13 +99,15 @@ Wichtig:
 * Die Doppelpunkte in der Chip-ID müssen erhalten bleiben.
 * Bitte nichts dazuschreiben und nichts weglassen.
 
-## Privates Projekt, Unterstützung und Freischaltung
+## Lizenz und Freischaltung
 
-Mika Lox Control ist ein privat entwickeltes DIY-/Hobbyprojekt. Es ist kein offizielles Produkt von Loxone, steht in keiner Verbindung zu Loxone und umfasst keinen offiziellen Loxone-Support. Hinter dem Projekt steht keine als Anbieter auftretende Firma. Die Entwicklung erfolgte über einen Zeitraum von etwa 1,5 Jahren und wird privat fortgeführt.
+Mika Lox Control ist ein unabhängiges Produkt von Michael Gärtner Photovoltaik. Es ist kein offizielles Produkt von Loxone, steht in keiner Verbindung zu Loxone und umfasst keinen offiziellen Loxone-Support.
 
-Du kannst frei entscheiden, ob du das Projekt unterstützen und eine Freischaltung anfordern möchtest. Wichtig: Für die Nutzung des Geräts ist ein individueller Zugangscode erforderlich. Dieser Zugangscode wird nach einer Zahlung von **20 €** bereitgestellt. Ohne diese Zahlung erhältst du keinen Zugangscode und das Gerät bleibt im Demo für 3 Tage und anschließend nicht nutzbar. Die Zahlung ist daher Voraussetzung für die Freischaltung und wird hier nicht als bloße „Spende“ bezeichnet.
+Du kannst die Firmware 3 Tage kostenlos testen. Danach brauchst du für die weitere Nutzung einen persönlichen Zugangscode: **20 € einmalig je Display, inkl. MwSt.** Er gilt dauerhaft für dieses eine Gerät. Ohne Zugangscode ist das Gerät nach der Demo nicht nutzbar.
 
-Diese Beschreibung soll den Ablauf transparent erklären. Sie trifft keine verbindliche Aussage darüber, wie das Projekt oder die Zahlung steuerlich, gewerblich oder rechtlich einzuordnen ist, und ersetzt keine Rechtsberatung.
+**Nicht wundern:** Bezahlt wird künftig über Paddle.com, unseren Verkaufspartner. Paddle ist dabei der Verkäufer, schickt dir die Rechnung und führt die Mehrwertsteuer ab. Auf Rechnung und Kontoauszug steht deshalb „Paddle“. Bis dahin zahlst du wie bisher über PayPal.
+
+[Nutzungsbedingungen](https://michi202020.github.io/agb/) · [Rückgabe](https://michi202020.github.io/rueckgabe/) · [Datenschutz](https://michi202020.github.io/datenschutz/) · [Impressum](https://michi202020.github.io/impressum/)
 
 ### So gehst du vor
 
