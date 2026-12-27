@@ -12,16 +12,20 @@ Neue Geräte installierst du wie in der [Anleitung](README.md) beschrieben.
 
 ### Eigenes Bild auf der großen Kachel
 
+![Ansicht Eigenes Bild mit Vorschau, QR-Code und Adresse](docs/galerie/img/eigenes-bild.png)
+
 Die große Kachel kann jetzt ein eigenes Bild zeigen, zum Beispiel ein Familienfoto oder ein Firmenlogo. Das Bild dient nur zur Anzeige und hat keine Schaltfunktion.
 
 **So geht es:**
 
 1. Bei einem Layout mit großer Kachel (1, 1+4 oder 1+6) auf der großen Kachel auf **Plus** tippen.
 2. Unten auf **Eigenes Bild** tippen.
-3. Das Display zeigt links die Vorschau und rechts einen **QR-Code** mit einer Adresse, zum Beispiel `http://192.168.1.50/`.
-4. Den QR-Code mit dem Handy scannen oder die Adresse am PC im Browser eingeben. Handy oder PC müssen im selben Netzwerk wie das Display sein.
-5. Auf der Seite **1. Bild auswählen** tippen und ein Foto oder Bild wählen.
-6. Auf **2. Hochladen** tippen. Kurz danach erscheint das Bild in der Vorschau am Display.
+3. Das Display zeigt links die Vorschau, rechts einen **QR-Code** und darunter eine Adresse, zum Beispiel `http://192.168.1.50/`.
+4. Die Hochlade-Seite öffnest du auf einem von zwei Wegen:
+   * **Mit dem Handy:** den QR-Code scannen. Das Handy muss dazu im selben Netzwerk wie das Display sein.
+   * **Mit dem PC oder Laptop:** die Adresse, die am Display steht, im Webbrowser eingeben.
+5. Auf der Seite **1. Bild auswählen** tippen oder klicken und ein Foto oder Bild wählen.
+6. Auf **2. Hochladen** tippen oder klicken. Kurz danach erscheint das Bild in der Vorschau am Display.
 7. Am Display auf **Übernehmen** tippen. Das Display startet neu und zeigt das Bild auf der großen Kachel.
 
 **Gut zu wissen:**
