@@ -10,6 +10,10 @@
   <a href="https://michi202020.github.io/Mika-Lox-Control/galerie/"><b>📸 Zur Bildergalerie – alle 48 Bildschirme in groß ansehen</b></a>
 </p>
 
+<p align="center">
+  <a href="CHANGELOG.md"><b>📝 Was ist neu? Zum Changelog mit Anleitung zu jeder Version</b></a>
+</p>
+
 ---
 
 Diese Anleitung beschreibt den kompletten Ablauf von der Firmware-Installation bis zur Freischaltung Schritt für Schritt.
