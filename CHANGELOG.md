@@ -8,6 +8,32 @@ Neue Geräte installierst du wie in der [Anleitung](README.md) beschrieben.
 
 ---
 
+## v1.1.4
+
+### Raumregelung V2: Fixer Sollwert ohne Ende
+
+Eine feste Temperatur kann jetzt **unbegrenzt** gelten, so wie in der Loxone App. Bisher musstest du immer Datum und Uhrzeit angeben.
+
+**So geht es:**
+
+1. Auf der Kachel der Raumregelung auf die große Temperatur tippen.
+2. **Fixer Sollwert** wählen und die Temperatur mit dem Schieber einstellen.
+3. **Unbegrenzt** einschalten. Datum und Uhrzeit verschwinden.
+4. Auf **OK - Übernehmen** tippen.
+
+Zurück zum Zeitplan geht es an derselben Stelle mit **Nach Zeitplan**.
+
+### Verbessert
+
+* **Farbe der Temperatur:** Die Zahl wird orange, solange geheizt wird, und blau, solange gekühlt wird. Sonst ist sie weiß.
+* **Minus und Plus:** Läuft ein fixer Sollwert, ändern die Tasten diesen Wert. Vorher haben sie auf Komfort umgeschaltet.
+* **Text auf der Kachel:** Dort steht jetzt „Fixer Sollwert“, mit Ende auch bis wann.
+* **Kühlen:** Ein fixer Sollwert mit Ende kann jetzt auch kühlen, wenn deine Anlage das unterstützt.
+* **Betriebsart:** Umschalten zwischen Auto, Heizen und Kühlen beendet den unbegrenzten fixen Sollwert nicht mehr.
+* **Schieber:** Er beginnt bei der aktuellen Soll-Temperatur und reicht bis höchstens 35 Grad.
+
+---
+
 ## v1.1.3
 
 ### Eigenes Bild auf der großen Kachel
